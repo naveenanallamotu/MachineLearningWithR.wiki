@@ -2,8 +2,8 @@ Data Preprocessing is a very essential and important step to be performed on the
 With this Preprocessing, we transform the data into a format that will be more easily and effectively processed for the purpose of the user
 I perform the following steps 
 I took the data set with four column country and Age, salary, purchased
- <br> </br>
-[[https://github.com/naveenanallamotu/pythonMachineLearning/blob/master/DataPreprocessing/documentation/dataset.PNG]]
+ <br>                                                                                                             </br>
+[[https://github.com/naveenanallamotu/MachineLearningWithR/blob/master/DataPreprocessing/documentation/dataimport.PNG]]
 <h4>Independent varibles</h4>
 Country, age, and salary 
 <h4>Dependent varible</h4>
