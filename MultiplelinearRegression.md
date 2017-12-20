@@ -20,5 +20,5 @@ profit
 <b>code</b>
 [[https://github.com/naveenanallamotu/MachineLearningWithR/blob/master/multiplereg/documentation/code.PNG]]
 <b>summary<b>
-https://github.com/naveenanallamotu/MachineLearningWithR/blob/master/multiplereg/documentation/summary.PNG
+[[https://github.com/naveenanallamotu/MachineLearningWithR/blob/master/multiplereg/documentation/summary.PNG]]
                                                                                             
