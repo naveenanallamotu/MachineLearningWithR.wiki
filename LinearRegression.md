@@ -24,8 +24,8 @@ With regressor, I try to predict the test values of salary with test values of Y
 #predicting the new observation
 y_pred = predict(Regressor, newdata = test.set)<br>                                                                 </br>  
 Now I am plotting the regression model using <b>ggplot</b> library <br>                                          </br>
-<h3> code</h3>
-[[https://github.com/naveenanallamotu/MachineLearningWithR/blob/master/linearreg/documentation/Rvisual.PNG]
+<h3> code for visulization</h3>
+[[https://github.com/naveenanallamotu/MachineLearningWithR/blob/master/linearreg/documentation/Rvisual.PNG]]
 we need to scatter the train set in the graph <br>                                                              </br>
 Now plot the line regression line with x_train and x_predicted values from the regeressor<br>                   </br>
 and we need to label according to the need
