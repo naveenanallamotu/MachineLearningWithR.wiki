@@ -14,6 +14,7 @@ As I took the very small dataset, Splitting of data into test and train sets.<br
 <b>Independent variable is level</b><br>                                                                            </br>                       
 <b> dependent variable is salary</b><br>  
 for polynomial regression, we need to multiple x^2 and X^3 values to the equation after that the dataset becomes as follow
+<br>                                                                                                               </br>
 [[https://github.com/naveenanallamotu/MachineLearningWithR/blob/master/polynomailreg/documentation/polynomailadding.PNG]]
 Now we need to apply the regression and  following is the code <br>                                                </br>
 [[https://github.com/naveenanallamotu/MachineLearningWithR/blob/master/polynomailreg/documentation/code.PNG]]<br>   </br>
