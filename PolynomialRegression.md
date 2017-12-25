@@ -17,6 +17,7 @@ for polynomial regression, we need to multiple x^2 and X^3 values to the equatio
 <br>                                                                                                               </br>
 [[https://github.com/naveenanallamotu/MachineLearningWithR/blob/master/polynomailreg/documentation/polynomailadding.PNG]]
 Now we need to apply the regression and  following is the code <br>                                                </br>
+<br>                                                                                                               </br>
 [[https://github.com/naveenanallamotu/MachineLearningWithR/blob/master/polynomailreg/documentation/code.PNG]]<br>   </br>
 Predicting the value of the 6.5 years.<br>                                                                          </br>
 [[https://github.com/naveenanallamotu/MachineLearningWithR/blob/master/polynomailreg/documentation/predict.PNG]]<br></br>
