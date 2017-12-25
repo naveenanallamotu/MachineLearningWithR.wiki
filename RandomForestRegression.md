@@ -18,16 +18,16 @@ code <br>                                                                       
 [[https://github.com/naveenanallamotu/MachineLearningWithR/blob/master/randomfroestReg/documentation/100.PNG]]
 Predicting the value of the 6.5 years.<br>                                                                          </br>
  [[https://github.com/naveenanallamotu/MachineLearningWithR/blob/master/randomfroestReg/documentation/100y.PNG]]<br>                                                                                                    </br>
-visualizing the results of the regression with 100 trees<br>                                                                     </br>
-[[https://github.com/naveenanallamotu/MachineLearningWithR/blob/master/randomfroestReg/documentation/Rplot2.png]]
+visualizing the results of the regression with 100 trees<br>                                                         </br>               
+[[https://github.com/naveenanallamotu/MachineLearningWithR/blob/master/randomfroestReg/documentation/Rplot02.png]]
 
-<h3>300 trees</h3>
+<h3>500 trees</h3>
 Now we need to apply the regression with <b> 500 trees to the following is the code <br>                                               </br>
 [[https://github.com/naveenanallamotu/MachineLearningWithR/blob/master/randomfroestReg/documentation/500.PNG]]
 Predicting the value of the 6.5 years.<br>                                                                          </br>
 [[https://github.com/naveenanallamotu/MachineLearningWithR/blob/master/randomfroestReg/documentation/501.PNG]] 
 <br>                                                                                                                 </br>
-visualizing the results of the regression with 300 trees<br>                                                                       </br>
+visualizing the results of the regression with 500 trees<br>                                                                       </br>
 [[https://github.com/naveenanallamotu/MachineLearningWithR/blob/master/randomfroestReg/documentation/Rplot3.png]]
 
 
