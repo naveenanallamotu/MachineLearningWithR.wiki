@@ -9,19 +9,18 @@ with this improvement, we reduced the bais....(linear regression) so that we hav
 Implementation.
 The data I took is salary database of the company. It consists of the position of employee and their salary with data I am trying to predict the salary of an intermediate level employee salary. who is having the 6.5 years of experience.
 
-As I took the very small dataset, Splitting of data into test and train sets.
-[[https://github.com/naveenanallamotu/MachineLearningWithR/blob/master/randomfroestReg/documentation/data.PNG]]
- <b>Independent variable is level</b><br>                                                                            </br>                       
+As I took the very small dataset, Splitting of data into test and train sets.<br>                                  </br>
+[[https://github.com/naveenanallamotu/MachineLearningWithR/blob/master/randomfroestReg/documentation/data.PNG]]<br> </br>
+<b>Independent variable is level</b><br>                                                                            </br>                       
 <b> dependent variable is salary</b><br>  
 for polynomial regression, we need to multiple x^2 and X^3 values to the equation after that the dataset becomes as follow
 [[https://github.com/naveenanallamotu/MachineLearningWithR/blob/master/polynomailreg/documentation/polynomailadding.PNG]]
-Now we need to apply the regression to the following is the code 
-[[https://github.com/naveenanallamotu/MachineLearningWithR/blob/master/polynomailreg/documentation/code.PNG]]
-
-Predicting the value of the 6.5 years.
-[[https://github.com/naveenanallamotu/MachineLearningWithR/blob/master/polynomailreg/documentation/predict.PNG]]
-predicted values of both linear and polynomial regression. 
+Now we need to apply the regression and  following is the code <br>                                                </br>
+[[https://github.com/naveenanallamotu/MachineLearningWithR/blob/master/polynomailreg/documentation/code.PNG]]<br>   </br>
+Predicting the value of the 6.5 years.<br>                                                                          </br>
+[[https://github.com/naveenanallamotu/MachineLearningWithR/blob/master/polynomailreg/documentation/predict.PNG]]<br></br>
+predicted values of both linear and polynomial regression. <br>                                                  </br>
 [[https://github.com/naveenanallamotu/MachineLearningWithR/blob/master/polynomailreg/documentation/perdicted%20value.PNG]]
-Comparing the visual graph of both linear and polynomial regression
+Comparing the visual graph of both linear and polynomial regression<br>                                            </br>
 [[https://github.com/naveenanallamotu/MachineLearningWithR/blob/master/polynomailreg/documentation/linearmodel.PNG]]
 [[https://github.com/naveenanallamotu/MachineLearningWithR/blob/master/polynomailreg/documentation/polymodel.PNG]]
