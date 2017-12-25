@@ -3,7 +3,7 @@ Implementation.<br>                                                             
 The data I took is salary database of the company. It consists of the position of employee and their salary with data I am trying to predict the salary of an intermediate level employee salary. who is having the 6.5 years of experience.
 As I took the very small dataset, Splitting of data into test and train sets.<br>                                    </br>                                            
 [[https://github.com/naveenanallamotu/MachineLearningWithR/blob/master/randomfroestReg/documentation/data.PNG]]
-It has many unnecessary columns so only One level and it has <b>Independent variable is level</b><br>                        
+ <b>Independent variable is level</b><br>                        
 <b> dependent variable is salary</b><br>                                                                                       </br>
 <h3>10 trees</h3>
 Now we need to apply the regression with <b> 10 trees to the following is the code <br>                                               </br>
